@@ -1,0 +1,6 @@
+{
+  "name": "VendorHub",
+  "description": "A wedding vendor marketplace connecting couples with venues, photographers, caterers, florists, makeup artists, DJs, and planners across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
